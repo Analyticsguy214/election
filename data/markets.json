@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795898616633,
+ "updatedAt": 1795898768257,
  "control": {
   "senate": {
    "kalshi": {
@@ -111,7 +111,7 @@
    },
    "polymarket": {
     "R": 0.0195,
-    "D": 0.003,
+    "D": 0.004,
     "src": "nevada-governor-margin-of-victory-2026"
    }
   },
@@ -301,14 +301,14 @@
    },
    "polymarket": {
     "R": 0.0005,
-    "D": 0.989,
+    "D": 0.9855,
     "src": "texas-senate-margin-of-victory-2026"
    }
   },
   "tx-05": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.9775,
+    "R": 0.9785,
     "D": 0.0005,
     "src": "tx-05-house-margin-of-victory-2026"
    }
@@ -333,7 +333,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.0025,
-    "R": 0.019,
+    "R": 0.0255,
     "src": "tx-30-house-margin-of-victory-2026"
    }
   },
@@ -578,7 +578,7 @@
   "h-mn-01": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.0075,
+    "R": 0.008,
     "D": 0.9895,
     "src": "mn-01-house-election-winner"
    }
@@ -594,7 +594,7 @@
   "h-nv-02": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.0445,
+    "R": 0.0485,
     "D": 0.894,
     "src": "nv-02-house-margin-of-victory-2026"
    }
@@ -610,7 +610,7 @@
   "h-nm-02": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.941,
+    "R": 0.9405,
     "D": 0.076,
     "src": "la-06-house-election-winner"
    }
@@ -697,7 +697,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.105,
-    "D": 0.0035,
+    "D": 0.003,
     "src": "pa-08-house-margin-of-victory-2026"
    }
   },
@@ -720,7 +720,7 @@
   "h-tx-15": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.4645,
+    "R": 0.4695,
     "D": 0.5295,
     "src": "tx-15-house-margin-of-victory-2026"
    }
@@ -753,7 +753,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.01,
-    "D": 0.0125,
+    "D": 0.0095,
     "src": "va-01-house-margin-of-victory-2026"
    }
   },
@@ -785,19 +785,12 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.002,
-    "D": 0.02,
+    "D": 0.0205,
     "src": "wi-03-house-margin-of-victory-2026"
    }
   }
  },
  "history": [
-  {
-   "t": 1795588775470,
-   "sk": 0.999,
-   "sp": 0.88,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1795588932873,
    "sk": 0.999,
@@ -14790,6 +14783,13 @@
    "sp": 0.885,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1795898768257,
+   "sk": 0.999,
+   "sp": 0.885,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14838,6 +14838,7 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
+  "kalshi miss events KXHOUSETX33-26 429 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
+  "kalshi miss KXHOUSETX33-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX33-26&limit=50"
  ]
 }
