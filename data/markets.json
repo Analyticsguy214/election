@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795989195155,
+ "updatedAt": 1795989361340,
  "control": {
   "senate": {
    "kalshi": {
@@ -253,7 +253,7 @@
    },
    "polymarket": {
     "R": 0.0145,
-    "I": 0.008,
+    "I": 0.0075,
     "D": 0.5,
     "src": "nebraska-senate-margin-of-victory-2026"
    }
@@ -333,7 +333,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.0025,
-    "R": 0.02,
+    "R": 0.0205,
     "src": "tx-30-house-margin-of-victory-2026"
    }
   },
@@ -446,14 +446,14 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.0015,
-    "R": 0.0355,
+    "R": 0.033,
     "src": "ca-22-house-margin-of-victory-2026"
    }
   },
   "h-ca-48": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.0165,
+    "D": 0.015,
     "R": 0.0015,
     "src": "ca-48-house-margin-of-victory-2026"
    }
@@ -594,7 +594,7 @@
   "h-nv-02": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.0495,
+    "R": 0.0485,
     "D": 0.8935,
     "src": "nv-02-house-margin-of-victory-2026"
    }
@@ -657,7 +657,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0005,
-    "D": 0.0495,
+    "D": 0.051,
     "src": "oh-09-house-margin-of-victory-2026"
    }
   },
@@ -688,7 +688,7 @@
   "h-pa-07": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.0015,
+    "D": 0.001,
     "R": 0.0005,
     "src": "pa-07-house-margin-of-victory-2026"
    }
@@ -697,7 +697,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.166,
-    "D": 0.003,
+    "D": 0.0045,
     "src": "pa-08-house-margin-of-victory-2026"
    }
   },
@@ -777,7 +777,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.001,
-    "D": 0.0085,
+    "D": 0.0075,
     "src": "wi-01-house-margin-of-victory-2026"
    }
   },
@@ -791,13 +791,6 @@
   }
  },
  "history": [
-  {
-   "t": 1795674065862,
-   "sk": 0.999,
-   "sp": 0.88,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1795674216450,
    "sk": 0.999,
@@ -14786,6 +14779,13 @@
   },
   {
    "t": 1795989195155,
+   "sk": 0.999,
+   "sp": 0.885,
+   "hk": 0.999,
+   "hp": 0.775
+  },
+  {
+   "t": 1795989361340,
    "sk": 0.999,
    "sp": 0.885,
    "hk": 0.999,
