@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796168191800,
+ "updatedAt": 1796168356424,
  "control": {
   "senate": {
    "kalshi": {
@@ -58,8 +58,9 @@
     "src": "GOVPARTYGA-26"
    },
    "polymarket": {
-    "D": 0.9995,
-    "src": "georgia-governor-election-margin-of-victory-first-round-20260805183754447"
+    "D": 0.655,
+    "R": 0.3455,
+    "src": "2028-presidential-election-georgia-winner"
    }
   },
   "gov-ia": {
@@ -90,9 +91,9 @@
     "src": "GOVPARTYMI-26"
    },
    "polymarket": {
-    "R": 0.0005,
-    "D": 0.0005,
-    "src": "michigan-governor-margin-of-victory-2026"
+    "D": 0.675,
+    "R": 0.295,
+    "src": "2028-presidential-election-michigan-winner"
    }
   },
   "gov-nh": {
@@ -134,9 +135,9 @@
     "src": "GOVPARTYWI-26"
    },
    "polymarket": {
-    "R": 0.0005,
-    "D": 0.0005,
-    "src": "wisconsin-governor-margin-of-victory-2026"
+    "D": 0.645,
+    "R": 0.345,
+    "src": "2028-presidential-election-wisconsin-winner"
    }
   },
   "sen-ak": {
@@ -170,7 +171,7 @@
     "src": "SENATEGA-26"
    },
    "polymarket": {
-    "D": 0.005,
+    "D": 0.004,
     "src": "jon-ossoff-or-raphael-warnock-out-from-the-senate-in-2026-20260714143604317"
    }
   },
@@ -333,7 +334,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.0025,
-    "R": 0.021,
+    "R": 0.019,
     "src": "tx-30-house-margin-of-victory-2026"
    }
   },
@@ -381,7 +382,7 @@
    },
    "polymarket": {
     "R": 0.0005,
-    "D": 0.93,
+    "D": 0.933,
     "src": "texas-governor-margin-of-victory-2026"
    }
   },
@@ -445,15 +446,15 @@
   "h-ca-22": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.0365,
-    "R": 0.0245,
+    "D": 0.038,
+    "R": 0.0225,
     "src": "ca-22-house-margin-of-victory-2026"
    }
   },
   "h-ca-48": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.003,
+    "D": 0.0025,
     "R": 0.0015,
     "src": "ca-48-house-margin-of-victory-2026"
    }
@@ -579,7 +580,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0145,
-    "D": 0.987,
+    "D": 0.986,
     "src": "mn-01-house-election-winner"
    }
   },
@@ -587,7 +588,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0005,
-    "D": 0.168,
+    "D": 0.164,
     "src": "mt-01-house-margin-of-victory-2026"
    }
   },
@@ -666,8 +667,8 @@
   "h-oh-10": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.024,
-    "D": 0.026,
+    "R": 0.022,
+    "D": 0.027,
     "src": "oh-10-house-margin-of-victory-2026"
    }
   },
@@ -683,7 +684,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0035,
-    "D": 0.011,
+    "D": 0.0095,
     "src": "pa-01-house-margin-of-victory-2026"
    }
   },
@@ -722,7 +723,7 @@
   "h-tx-15": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.471,
+    "R": 0.4695,
     "D": 0.5295,
     "src": "tx-15-house-margin-of-victory-2026"
    }
@@ -793,13 +794,6 @@
   }
  },
  "history": [
-  {
-   "t": 1795849439449,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1795849590002,
    "sk": 0.999,
@@ -14788,6 +14782,13 @@
   },
   {
    "t": 1796168191800,
+   "sk": 0.999,
+   "sp": 0.88,
+   "hk": 0.999,
+   "hp": 0.775
+  },
+  {
+   "t": 1796168356424,
    "sk": 0.999,
    "sp": 0.88,
    "hk": 0.999,
