@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796241378618,
+ "updatedAt": 1796241543026,
  "control": {
   "senate": {
    "kalshi": {
@@ -71,7 +71,7 @@
    },
    "polymarket": {
     "R": 0.002,
-    "D": 0.016,
+    "D": 0.0255,
     "src": "iowa-governor-margin-of-victory-2026"
    }
   },
@@ -124,7 +124,7 @@
    },
    "polymarket": {
     "R": 0.0005,
-    "D": 0.011,
+    "D": 0.015,
     "src": "ohio-governor-margin-of-victory-2026"
    }
   },
@@ -446,7 +446,7 @@
   "h-ca-22": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.003,
+    "D": 0.0025,
     "R": 0.0005,
     "src": "ca-22-house-margin-of-victory-2026"
    }
@@ -454,7 +454,7 @@
   "h-ca-48": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.0025,
+    "D": 0.002,
     "R": 0.0015,
     "src": "ca-48-house-margin-of-victory-2026"
    }
@@ -578,8 +578,8 @@
   "h-mn-01": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.0125,
-    "D": 0.9845,
+    "R": 0.0175,
+    "D": 0.9805,
     "src": "mn-01-house-election-winner"
    }
   },
@@ -594,7 +594,7 @@
   "h-nv-02": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.904,
+    "D": 0.0005,
     "src": "nv-02-house-margin-of-victory-2026"
    }
   },
@@ -617,8 +617,8 @@
   "h-ny-17": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.2065,
-    "D": 0.175,
+    "R": 0.106,
+    "D": 0.174,
     "src": "ny-17-house-margin-of-victory-2026"
    }
   },
@@ -658,22 +658,22 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0005,
-    "D": 0.0965,
+    "D": 0.0945,
     "src": "oh-09-house-margin-of-victory-2026"
    }
   },
   "h-oh-10": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.0215,
-    "D": 0.049,
+    "R": 0.0255,
+    "D": 0.045,
     "src": "oh-10-house-margin-of-victory-2026"
    }
   },
   "h-oh-15": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.294,
+    "R": 0.215,
     "D": 0.985,
     "src": "oh-15-house-margin-of-victory-2026"
    }
@@ -682,7 +682,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0035,
-    "D": 0.013,
+    "D": 0.0095,
     "src": "pa-01-house-margin-of-victory-2026"
    }
   },
@@ -697,7 +697,7 @@
   "h-pa-08": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.4275,
+    "R": 0.418,
     "D": 0.003,
     "src": "pa-08-house-margin-of-victory-2026"
    }
@@ -721,7 +721,7 @@
   "h-tx-15": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.1445,
+    "R": 0.135,
     "D": 0.939,
     "src": "tx-15-house-margin-of-victory-2026"
    }
@@ -769,7 +769,7 @@
   "h-wa-03": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.227,
+    "D": 0.224,
     "R": 0.1245,
     "src": "wa-03-house-margin-of-victory-2026"
    }
@@ -792,13 +792,6 @@
   }
  },
  "history": [
-  {
-   "t": 1795921882422,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1795922042703,
    "sk": 0.999,
@@ -14787,6 +14780,13 @@
   },
   {
    "t": 1796241378618,
+   "sk": 0.999,
+   "sp": 0.885,
+   "hk": 0.999,
+   "hp": 0.775
+  },
+  {
+   "t": 1796241543026,
    "sk": 0.999,
    "sp": 0.885,
    "hk": 0.999,
