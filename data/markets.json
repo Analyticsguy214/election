@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796180179745,
+ "updatedAt": 1796180330117,
  "control": {
   "senate": {
    "kalshi": {
@@ -111,7 +111,7 @@
     "src": "GOVPARTYNV-26"
    },
    "polymarket": {
-    "R": 0.011,
+    "R": 0.01,
     "D": 0.004,
     "src": "nevada-governor-margin-of-victory-2026"
    }
@@ -334,7 +334,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.0025,
-    "R": 0.164,
+    "R": 0.173,
     "src": "tx-30-house-margin-of-victory-2026"
    }
   },
@@ -446,8 +446,8 @@
   "h-ca-22": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.0305,
-    "R": 0.045,
+    "D": 0.0275,
+    "R": 0.042,
     "src": "ca-22-house-margin-of-victory-2026"
    }
   },
@@ -578,7 +578,7 @@
   "h-mn-01": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.015,
+    "R": 0.0145,
     "D": 0.9895,
     "src": "mn-01-house-election-winner"
    }
@@ -587,7 +587,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0005,
-    "D": 0.1695,
+    "D": 0.17,
     "src": "mt-01-house-margin-of-victory-2026"
    }
   },
@@ -659,14 +659,14 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0005,
-    "D": 0.1415,
+    "D": 0.1405,
     "src": "oh-09-house-margin-of-victory-2026"
    }
   },
   "h-oh-10": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.03,
+    "R": 0.0305,
     "D": 0.028,
     "src": "oh-10-house-margin-of-victory-2026"
    }
@@ -722,7 +722,7 @@
   "h-tx-15": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.4725,
+    "R": 0.4735,
     "D": 0.5295,
     "src": "tx-15-house-margin-of-victory-2026"
    }
@@ -793,13 +793,6 @@
   }
  },
  "history": [
-  {
-   "t": 1795861428382,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1795861592297,
    "sk": 0.999,
@@ -14792,6 +14785,13 @@
    "sp": 0.88,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796180330117,
+   "sk": 0.999,
+   "sp": 0.88,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14839,6 +14839,7 @@
   "kalshi miss events HOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX30-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
+  "kalshi miss KXHOUSETX32-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX32-26&limit=50",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
   "kalshi miss KXHOUSETX33-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX33-26&limit=50"
