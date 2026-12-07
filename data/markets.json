@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796680315424,
+ "updatedAt": 1796680468970,
  "control": {
   "senate": {
    "kalshi": {
@@ -681,7 +681,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0035,
-    "D": 0.01,
+    "D": 0.014,
     "src": "pa-01-house-margin-of-victory-2026"
    }
   },
@@ -696,8 +696,8 @@
   "h-pa-08": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.297,
-    "D": 0.3305,
+    "R": 0.291,
+    "D": 0.3435,
     "src": "pa-08-house-margin-of-victory-2026"
    }
   },
@@ -789,13 +789,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796360026525,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796360178340,
    "sk": 0.999,
@@ -14788,6 +14781,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796680468970,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14837,7 +14837,6 @@
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss KXHOUSETX32-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX32-26&limit=50",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
-  "kalshi miss KXHOUSETX33-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX33-26&limit=50"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
  ]
 }
