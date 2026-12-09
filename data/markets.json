@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796824361803,
+ "updatedAt": 1796824533059,
  "control": {
   "senate": {
    "kalshi": {
@@ -195,8 +195,8 @@
     "src": "SENATEKS-26"
    },
    "polymarket": {
-    "D": 0.57,
-    "R": 0.435,
+    "D": 0.51,
+    "R": 0.44,
     "src": "2028-kansas-senate-election-winner"
    }
   },
@@ -598,7 +598,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.946,
-    "D": 0.052,
+    "D": 0.053,
     "src": "la-06-house-election-winner"
    }
   },
@@ -606,7 +606,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.946,
-    "D": 0.052,
+    "D": 0.053,
     "src": "la-06-house-election-winner"
    }
   },
@@ -614,7 +614,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0995,
-    "D": 0.174,
+    "D": 0.1715,
     "src": "ny-17-house-margin-of-victory-2026"
    }
   },
@@ -763,7 +763,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.946,
-    "D": 0.052,
+    "D": 0.053,
     "src": "la-06-house-election-winner"
    }
   },
@@ -771,19 +771,12 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.946,
-    "D": 0.051,
+    "D": 0.053,
     "src": "la-06-house-election-winner"
    }
   }
  },
  "history": [
-  {
-   "t": 1796501908743,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796502067576,
    "sk": 0.999,
@@ -14776,6 +14769,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796824533059,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14824,7 +14824,6 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
-  "poly miss WI-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-03%20House%20Election%20Winner&limit_per_type=8&events_status=active"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
  ]
 }
