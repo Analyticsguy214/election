@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796813931203,
+ "updatedAt": 1796814089194,
  "control": {
   "senate": {
    "kalshi": {
@@ -183,8 +183,8 @@
     "src": "SENATEIA-26"
    },
    "polymarket": {
-    "D": 0.41,
-    "R": 0.35,
+    "D": 0.35,
+    "R": 0.62,
     "src": "2028-iowa-senate-election-winner"
    }
   },
@@ -196,7 +196,7 @@
    },
    "polymarket": {
     "D": 0.585,
-    "R": 0.405,
+    "R": 0.4,
     "src": "2028-kansas-senate-election-winner"
    }
   },
@@ -281,7 +281,7 @@
    },
    "polymarket": {
     "D": 0.455,
-    "R": 0.48,
+    "R": 0.475,
     "src": "2028-ohio-senate-election-winner"
    }
   },
@@ -777,13 +777,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796491151803,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796491319908,
    "sk": 0.999,
@@ -14776,6 +14769,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796814089194,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14820,7 +14820,6 @@
   "kalshi miss events KXHOUSETX6-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX6-26?with_nested_markets=true",
   "kalshi miss events HOUSETX24-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX24-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX24-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX24-26?with_nested_markets=true",
-  "kalshi miss KXHOUSETX24-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX24-26&limit=50",
   "kalshi miss events HOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX30-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
