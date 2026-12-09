@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796780247160,
+ "updatedAt": 1796780415976,
  "control": {
   "senate": {
    "kalshi": {
@@ -196,7 +196,7 @@
    },
    "polymarket": {
     "D": 0.56,
-    "R": 0.445,
+    "R": 0.44,
     "src": "2028-kansas-senate-election-winner"
    }
   },
@@ -311,15 +311,16 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.9995,
-    "D": 0.1025,
+    "D": 0.1055,
     "src": "tx-36-house-margin-of-victory-2026"
    }
   },
   "tx-06": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.76,
-    "src": "tx-06-house-margin-of-victory-2026"
+    "R": 0.9995,
+    "D": 0.1055,
+    "src": "tx-36-house-margin-of-victory-2026"
    }
   },
   "tx-24": {
@@ -352,7 +353,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.9995,
-    "D": 0.1025,
+    "D": 0.1055,
     "src": "tx-36-house-margin-of-victory-2026"
    }
   },
@@ -600,16 +601,16 @@
   "h-nj-07": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.9745,
-    "D": 0.025,
+    "R": 0.9735,
+    "D": 0.0245,
     "src": "la-05-house-election-winner"
    }
   },
   "h-nm-02": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.9745,
-    "D": 0.025,
+    "R": 0.9735,
+    "D": 0.0245,
     "src": "la-05-house-election-winner"
    }
   },
@@ -716,7 +717,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.9995,
-    "D": 0.1025,
+    "D": 0.1055,
     "src": "tx-36-house-margin-of-victory-2026"
    }
   },
@@ -724,7 +725,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.9995,
-    "D": 0.1025,
+    "D": 0.1055,
     "src": "tx-36-house-margin-of-victory-2026"
    }
   },
@@ -732,7 +733,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.9995,
-    "D": 0.1025,
+    "D": 0.1055,
     "src": "tx-36-house-margin-of-victory-2026"
    }
   },
@@ -740,7 +741,6 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.0005,
-    "R": 0.0005,
     "src": "tx-29-house-margin-of-victory-2026"
    }
   },
@@ -769,28 +769,21 @@
   "h-wi-01": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.9745,
-    "D": 0.025,
+    "R": 0.9735,
+    "D": 0.0245,
     "src": "la-05-house-election-winner"
    }
   },
   "h-wi-03": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.9745,
-    "D": 0.025,
+    "R": 0.9735,
+    "D": 0.0245,
     "src": "la-05-house-election-winner"
    }
   }
  },
  "history": [
-  {
-   "t": 1796456651740,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796456820995,
    "sk": 0.999,
@@ -14779,6 +14772,13 @@
   },
   {
    "t": 1796780247160,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
+  },
+  {
+   "t": 1796780415976,
    "sk": 0.999,
    "sp": 0.875,
    "hk": 0.999,
