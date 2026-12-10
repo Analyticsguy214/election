@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796942692271,
+ "updatedAt": 1796942850415,
  "control": {
   "senate": {
    "kalshi": {
@@ -147,9 +147,9 @@
     "src": "SENATEAK-26"
    },
    "polymarket": {
-    "R": 0.0005,
-    "D": 0.0005,
-    "src": "alaska-senate-election-margin-of-victory-final-round"
+    "D": 0.505,
+    "R": 0.5,
+    "src": "2028-alaska-senate-election-winner"
    }
   },
   "sen-fl": {
@@ -292,7 +292,7 @@
     "src": "SENATESC-26"
    },
    "polymarket": {
-    "D": 0.5,
+    "D": 0.185,
     "R": 0.5,
     "src": "2028-south-carolina-senate-election-winner"
    }
@@ -776,13 +776,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796615855252,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796616010213,
    "sk": 0.999,
@@ -14775,6 +14768,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796942850415,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14823,6 +14823,7 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
+  "kalshi miss KXHOUSETX33-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX33-26&limit=50"
  ]
 }
