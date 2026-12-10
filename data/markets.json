@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796945210805,
+ "updatedAt": 1796945368540,
  "control": {
   "senate": {
    "kalshi": {
@@ -100,7 +100,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.42,
-    "R": 0.395,
+    "R": 0.4,
     "src": "2028-new-hampshire-governor-election-winner"
    }
   },
@@ -292,7 +292,7 @@
     "src": "SENATESC-26"
    },
    "polymarket": {
-    "D": 0.48,
+    "D": 0.27,
     "R": 0.4,
     "src": "2028-south-carolina-senate-election-winner"
    }
@@ -770,19 +770,12 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.979,
-    "D": 0.0255,
+    "D": 0.0245,
     "src": "la-05-house-election-winner"
    }
   }
  },
  "history": [
-  {
-   "t": 1796618326037,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796618480726,
    "sk": 0.999,
@@ -14775,6 +14768,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796945368540,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14823,8 +14823,6 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
-  "poly miss WI-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-03%20House%20Election%20Winner&limit_per_type=8&events_status=active",
-  "poly miss Wisconsin 3 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Wisconsin%203%20congressional%20district%202026&limit_per_type=8&events_status=active"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
  ]
 }
