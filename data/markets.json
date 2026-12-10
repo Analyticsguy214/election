@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796942850415,
+ "updatedAt": 1796943006730,
  "control": {
   "senate": {
    "kalshi": {
@@ -100,7 +100,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.42,
-    "R": 0.405,
+    "R": 0.4,
     "src": "2028-new-hampshire-governor-election-winner"
    }
   },
@@ -147,8 +147,8 @@
     "src": "SENATEAK-26"
    },
    "polymarket": {
-    "D": 0.505,
-    "R": 0.5,
+    "D": 0.27,
+    "R": 0.64,
     "src": "2028-alaska-senate-election-winner"
    }
   },
@@ -196,7 +196,7 @@
    },
    "polymarket": {
     "D": 0.275,
-    "R": 0.395,
+    "R": 0.4,
     "src": "2028-kansas-senate-election-winner"
    }
   },
@@ -293,7 +293,7 @@
    },
    "polymarket": {
     "D": 0.185,
-    "R": 0.5,
+    "R": 0.75,
     "src": "2028-south-carolina-senate-election-winner"
    }
   },
@@ -776,13 +776,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796616010213,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796616168491,
    "sk": 0.999,
@@ -14775,6 +14768,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796943006730,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14823,7 +14823,6 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
-  "kalshi miss KXHOUSETX33-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX33-26&limit=50"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
  ]
 }
