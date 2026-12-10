@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796908182086,
+ "updatedAt": 1796908341503,
  "control": {
   "senate": {
    "kalshi": {
@@ -21,7 +21,7 @@
    },
    "polymarket": {
     "D": 0.775,
-    "R": 0.19,
+    "R": 0.185,
     "src": "which-party-will-win-the-house-in-2028"
    }
   }
@@ -136,7 +136,7 @@
    },
    "polymarket": {
     "D": 0.65,
-    "R": 0.345,
+    "R": 0.35,
     "src": "2028-presidential-election-wisconsin-winner"
    }
   },
@@ -614,7 +614,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.0995,
-    "D": 0.151,
+    "D": 0.1735,
     "src": "ny-17-house-margin-of-victory-2026"
    }
   },
@@ -777,13 +777,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796581907959,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796582063999,
    "sk": 0.999,
@@ -14776,6 +14769,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796908341503,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14824,6 +14824,8 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
+  "poly miss WI-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-03%20House%20Election%20Winner&limit_per_type=8&events_status=active",
+  "poly miss Wisconsin 3 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Wisconsin%203%20congressional%20district%202026&limit_per_type=8&events_status=active"
  ]
 }
