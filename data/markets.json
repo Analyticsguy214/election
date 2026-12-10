@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796944897828,
+ "updatedAt": 1796945053364,
  "control": {
   "senate": {
    "kalshi": {
@@ -147,7 +147,7 @@
     "src": "SENATEAK-26"
    },
    "polymarket": {
-    "D": 0.27,
+    "D": 0.275,
     "R": 0.64,
     "src": "2028-alaska-senate-election-winner"
    }
@@ -243,7 +243,7 @@
    },
    "polymarket": {
     "D": 0.65,
-    "R": 0.34,
+    "R": 0.325,
     "src": "2028-north-carolina-senate-election-winner"
    }
   },
@@ -281,7 +281,7 @@
    },
    "polymarket": {
     "D": 0.525,
-    "R": 0.45,
+    "R": 0.445,
     "src": "2028-ohio-senate-election-winner"
    }
   },
@@ -292,8 +292,8 @@
     "src": "SENATESC-26"
    },
    "polymarket": {
-    "D": 0.49,
-    "R": 0.75,
+    "D": 0.48,
+    "R": 0.74,
     "src": "2028-south-carolina-senate-election-winner"
    }
   },
@@ -761,28 +761,21 @@
   "h-wi-01": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.9785,
-    "D": 0.0265,
+    "R": 0.979,
+    "D": 0.0255,
     "src": "la-05-house-election-winner"
    }
   },
   "h-wi-03": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.9785,
-    "D": 0.0265,
+    "R": 0.979,
+    "D": 0.0255,
     "src": "la-05-house-election-winner"
    }
   }
  },
  "history": [
-  {
-   "t": 1796618018137,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796618171876,
    "sk": 0.999,
@@ -14775,6 +14768,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796945053364,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14817,21 +14817,13 @@
   "kalshi miss events KXHOUSETX5-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX5-26?with_nested_markets=true",
   "kalshi miss events HOUSETX6-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX6-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX6-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX6-26?with_nested_markets=true",
+  "kalshi miss KXHOUSETX6-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX6-26&limit=50",
   "kalshi miss events HOUSETX24-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX24-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX24-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX24-26?with_nested_markets=true",
-  "kalshi miss KXHOUSETX24-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX24-26&limit=50",
   "kalshi miss events HOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX30-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
-  "kalshi miss KXHOUSETX32-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX32-26&limit=50",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
-  "poly miss Virginia 2 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Virginia%202%20congressional%20district%202026&limit_per_type=8&events_status=active",
-  "poly miss WA-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WA-03%20House%20Election%20Winner&limit_per_type=8&events_status=active",
-  "poly miss Washington 3 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Washington%203%20congressional%20district%202026&limit_per_type=8&events_status=active",
-  "poly miss WI-01 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-01%20House%20Election%20Winner&limit_per_type=8&events_status=active",
-  "poly miss Wisconsin 1 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Wisconsin%201%20congressional%20district%202026&limit_per_type=8&events_status=active",
-  "poly miss WI-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-03%20House%20Election%20Winner&limit_per_type=8&events_status=active",
-  "poly miss Wisconsin 3 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Wisconsin%203%20congressional%20district%202026&limit_per_type=8&events_status=active"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
  ]
 }
