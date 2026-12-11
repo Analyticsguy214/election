@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796991678984,
+ "updatedAt": 1796991853012,
  "control": {
   "senate": {
    "kalshi": {
@@ -148,7 +148,7 @@
    },
    "polymarket": {
     "D": 0.29,
-    "R": 0.635,
+    "R": 0.41,
     "src": "2028-alaska-senate-election-winner"
    }
   },
@@ -196,7 +196,7 @@
    },
    "polymarket": {
     "D": 0.275,
-    "R": 0.505,
+    "R": 0.5,
     "src": "2028-kansas-senate-election-winner"
    }
   },
@@ -776,13 +776,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796664202619,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796664355721,
    "sk": 0.999,
@@ -14775,6 +14768,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796991853012,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14823,6 +14823,12 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
+  "poly miss WA-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WA-03%20House%20Election%20Winner&limit_per_type=8&events_status=active",
+  "poly miss Washington 3 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Washington%203%20congressional%20district%202026&limit_per_type=8&events_status=active",
+  "poly miss WI-01 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-01%20House%20Election%20Winner&limit_per_type=8&events_status=active",
+  "poly miss Wisconsin 1 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Wisconsin%201%20congressional%20district%202026&limit_per_type=8&events_status=active",
+  "poly miss WI-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-03%20House%20Election%20Winner&limit_per_type=8&events_status=active",
+  "poly miss Wisconsin 3 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Wisconsin%203%20congressional%20district%202026&limit_per_type=8&events_status=active"
  ]
 }
