@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796991337101,
+ "updatedAt": 1796991508921,
  "control": {
   "senate": {
    "kalshi": {
@@ -196,7 +196,7 @@
    },
    "polymarket": {
     "D": 0.275,
-    "R": 0.51,
+    "R": 0.505,
     "src": "2028-kansas-senate-election-winner"
    }
   },
@@ -405,7 +405,7 @@
   "h-ak-al": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.255,
+    "D": 0.25,
     "R": 0.725,
     "src": "2028-presidential-election-alaska-winner"
    }
@@ -776,13 +776,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796663896549,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796664049213,
    "sk": 0.999,
@@ -14775,6 +14768,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1796991508921,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14824,6 +14824,9 @@
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
+  "poly miss TX-35 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=TX-35%20House%20Election%20Winner&limit_per_type=8&events_status=active",
+  "poly miss Texas 35 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Texas%2035%20congressional%20district%202026&limit_per_type=8&events_status=active",
+  "poly miss VA-01 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=VA-01%20House%20Election%20Winner&limit_per_type=8&events_status=active",
   "poly miss Virginia 1 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Virginia%201%20congressional%20district%202026&limit_per_type=8&events_status=active",
   "poly miss VA-02 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=VA-02%20House%20Election%20Winner&limit_per_type=8&events_status=active",
   "poly miss Virginia 2 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Virginia%202%20congressional%20district%202026&limit_per_type=8&events_status=active",
