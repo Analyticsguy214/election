@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797008971117,
+ "updatedAt": 1797009159248,
  "control": {
   "senate": {
    "kalshi": {
@@ -243,7 +243,7 @@
    },
    "polymarket": {
     "D": 0.64,
-    "R": 0.335,
+    "R": 0.325,
     "src": "2028-north-carolina-senate-election-winner"
    }
   },
@@ -599,7 +599,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.983,
-    "D": 0.019,
+    "D": 0.0185,
     "src": "la-05-house-election-winner"
    }
   },
@@ -607,7 +607,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.983,
-    "D": 0.019,
+    "D": 0.0185,
     "src": "la-05-house-election-winner"
    }
   },
@@ -762,7 +762,7 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.983,
-    "D": 0.019,
+    "D": 0.0185,
     "src": "la-05-house-election-winner"
    }
   },
@@ -770,19 +770,12 @@
    "kalshi": null,
    "polymarket": {
     "R": 0.983,
-    "D": 0.019,
+    "D": 0.0185,
     "src": "la-05-house-election-winner"
    }
   }
  },
  "history": [
-  {
-   "t": 1796679545867,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796679699899,
    "sk": 0.999,
@@ -14775,6 +14768,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1797009159248,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14823,7 +14823,6 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
-  "votehub miss fetch failed"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
  ]
 }
