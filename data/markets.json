@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797015328557,
+ "updatedAt": 1797015486389,
  "control": {
   "senate": {
    "kalshi": {
@@ -100,7 +100,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.42,
-    "R": 0.4,
+    "R": 0.395,
     "src": "2028-new-hampshire-governor-election-winner"
    }
   },
@@ -148,7 +148,7 @@
    },
    "polymarket": {
     "D": 0.29,
-    "R": 0.655,
+    "R": 0.635,
     "src": "2028-alaska-senate-election-winner"
    }
   },
@@ -761,7 +761,7 @@
   "h-wi-01": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.987,
+    "R": 0.9875,
     "D": 0.015,
     "src": "la-05-house-election-winner"
    }
@@ -769,20 +769,13 @@
   "h-wi-03": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.987,
+    "R": 0.9875,
     "D": 0.015,
     "src": "la-05-house-election-winner"
    }
   }
  },
  "history": [
-  {
-   "t": 1796686381428,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796686557816,
    "sk": 0.999,
@@ -14775,6 +14768,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1797015486389,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14817,6 +14817,7 @@
   "kalshi miss events KXHOUSETX5-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX5-26?with_nested_markets=true",
   "kalshi miss events HOUSETX6-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX6-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX6-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX6-26?with_nested_markets=true",
+  "kalshi miss KXHOUSETX6-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX6-26&limit=50",
   "kalshi miss events HOUSETX24-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX24-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX24-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX24-26?with_nested_markets=true",
   "kalshi miss events HOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX30-26?with_nested_markets=true",
