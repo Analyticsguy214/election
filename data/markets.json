@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797021907660,
+ "updatedAt": 1797022064070,
  "control": {
   "senate": {
    "kalshi": {
@@ -268,8 +268,8 @@
     "src": "SENATENH-26"
    },
    "polymarket": {
-    "D": 0.61,
-    "R": 0.24,
+    "D": 0.625,
+    "R": 0.245,
     "src": "2028-new-hampshire-senate-election-winner"
    }
   },
@@ -634,7 +634,7 @@
   "h-nc-01": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.475,
+    "D": 0.495,
     "R": 0.27,
     "src": "2028-north-carolina-governor-election-winner"
    }
@@ -642,7 +642,7 @@
   "h-nc-11": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.475,
+    "D": 0.495,
     "R": 0.27,
     "src": "2028-north-carolina-governor-election-winner"
    }
@@ -786,13 +786,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796693740186,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796693912872,
    "sk": 0.999,
@@ -14785,6 +14778,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1797022064070,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14833,6 +14833,7 @@
   "kalshi miss KXHOUSETX24-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX24-26&limit=50",
   "kalshi miss events HOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX30-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
+  "kalshi miss KXHOUSETX30-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX30-26&limit=50",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss KXHOUSETX32-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXHOUSETX32-26&limit=50",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
