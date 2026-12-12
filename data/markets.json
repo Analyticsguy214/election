@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797060573506,
+ "updatedAt": 1797060743356,
  "control": {
   "senate": {
    "kalshi": {
@@ -100,7 +100,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.42,
-    "R": 0.5,
+    "R": 0.48,
     "src": "2028-new-hampshire-governor-election-winner"
    }
   },
@@ -196,7 +196,7 @@
    },
    "polymarket": {
     "D": 0.275,
-    "R": 0.555,
+    "R": 0.56,
     "src": "2028-kansas-senate-election-winner"
    }
   },
@@ -603,16 +603,16 @@
   "h-nj-07": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.984,
-    "D": 0.017,
+    "R": 0.987,
+    "D": 0.015,
     "src": "la-05-house-election-winner"
    }
   },
   "h-nm-02": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.984,
-    "D": 0.017,
+    "R": 0.987,
+    "D": 0.015,
     "src": "la-05-house-election-winner"
    }
   },
@@ -785,13 +785,6 @@
   }
  },
  "history": [
-  {
-   "t": 1796731064256,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1796731222467,
    "sk": 0.999,
@@ -14784,6 +14777,13 @@
    "sp": 0.875,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1797060743356,
+   "sk": 0.999,
+   "sp": 0.875,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14833,6 +14833,11 @@
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
   "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
+  "poly miss Virginia 1 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Virginia%201%20congressional%20district%202026&limit_per_type=8&events_status=active",
+  "poly miss VA-02 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=VA-02%20House%20Election%20Winner&limit_per_type=8&events_status=active",
+  "poly miss Virginia 2 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Virginia%202%20congressional%20district%202026&limit_per_type=8&events_status=active",
+  "poly miss WA-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WA-03%20House%20Election%20Winner&limit_per_type=8&events_status=active",
+  "poly miss Washington 3 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Washington%203%20congressional%20district%202026&limit_per_type=8&events_status=active",
   "poly miss WI-01 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-01%20House%20Election%20Winner&limit_per_type=8&events_status=active",
   "poly miss Wisconsin 1 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Wisconsin%201%20congressional%20district%202026&limit_per_type=8&events_status=active",
   "poly miss WI-03 House Election Winner 429 https://gamma-api.polymarket.com/public-search?q=WI-03%20House%20Election%20Winner&limit_per_type=8&events_status=active",
