@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797472892167,
+ "updatedAt": 1797473068712,
  "control": {
   "senate": {
    "kalshi": {
@@ -21,7 +21,7 @@
    },
    "polymarket": {
     "D": 0.775,
-    "R": 0.205,
+    "R": 0.2,
     "src": "which-party-will-win-the-house-in-2028"
    }
   }
@@ -268,7 +268,7 @@
    },
    "polymarket": {
     "D": 0.72,
-    "R": 0.26,
+    "R": 0.255,
     "src": "2028-new-hampshire-senate-election-winner"
    }
   },
@@ -412,7 +412,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.255,
-    "R": 0.725,
+    "R": 0.72,
     "src": "2028-presidential-election-alaska-winner"
    }
   },
@@ -611,7 +611,7 @@
   "h-nm-02": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.84,
+    "D": 0.825,
     "R": 0.115,
     "src": "2028-presidential-election-new-mexico-winner"
    }
@@ -783,13 +783,6 @@
   }
  },
  "history": [
-  {
-   "t": 1797145317792,
-   "sk": 0.999,
-   "sp": 0.875,
-   "hk": 0.999,
-   "hp": 0.775
-  },
   {
    "t": 1797145492081,
    "sk": 0.999,
@@ -14782,6 +14775,13 @@
    "sp": 0.885,
    "hk": 0.999,
    "hp": 0.775
+  },
+  {
+   "t": 1797473068712,
+   "sk": 0.999,
+   "sp": 0.885,
+   "hk": 0.999,
+   "hp": 0.775
   }
  ],
  "outside": {
@@ -14830,7 +14830,6 @@
   "kalshi miss events KXHOUSETX30-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX30-26?with_nested_markets=true",
   "kalshi miss events HOUSETX32-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX32-26?with_nested_markets=true",
   "kalshi miss events HOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/HOUSETX33-26?with_nested_markets=true",
-  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true",
-  "poly miss Wisconsin 3 congressional district 2026 429 https://gamma-api.polymarket.com/public-search?q=Wisconsin%203%20congressional%20district%202026&limit_per_type=8&events_status=active"
+  "kalshi miss events KXHOUSETX33-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXHOUSETX33-26?with_nested_markets=true"
  ]
 }
