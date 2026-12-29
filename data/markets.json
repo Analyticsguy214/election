@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798578744256,
+ "updatedAt": 1798578900290,
  "control": {
   "senate": {
    "kalshi": {
@@ -99,7 +99,7 @@
   "gov-nh": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.32,
+    "D": 0.26,
     "R": 0.62,
     "src": "2028-new-hampshire-governor-election-winner"
    }
@@ -148,7 +148,7 @@
    },
    "polymarket": {
     "D": 0.245,
-    "R": 0.675,
+    "R": 0.67,
     "src": "2028-alaska-senate-election-winner"
    }
   },
@@ -172,7 +172,7 @@
    },
    "polymarket": {
     "D": 0.72,
-    "R": 0.235,
+    "R": 0.215,
     "src": "2028-georgia-senate-election-winner"
    }
   },
@@ -419,16 +419,17 @@
   "h-al-02": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.085,
-    "R": 0.84,
-    "src": "2028-al-01-house-election-winner"
+    "D": 0.5,
+    "R": 0.5,
+    "src": "2028-al-02-house-election-winner"
    }
   },
   "h-az-01": {
    "kalshi": null,
    "polymarket": {
-    "R": 0.9955,
-    "src": "az-09-house-margin-of-victory-2026"
+    "D": 0.5,
+    "R": 0.5,
+    "src": "2028-az-01-house-election-winner"
    }
   },
   "h-az-02": {
@@ -545,9 +546,9 @@
   "h-ky-06": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.08,
-    "R": 0.85,
-    "src": "2028-al-01-house-election-winner"
+    "D": 0.5,
+    "R": 0.5,
+    "src": "2028-al-06-house-election-winner"
    }
   },
   "h-me-02": {
@@ -569,7 +570,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.535,
-    "R": 0.235,
+    "R": 0.165,
     "src": "mn-03-special-election-winner"
    }
   },
@@ -606,17 +607,17 @@
   "h-nj-07": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.08,
-    "R": 0.85,
-    "src": "2028-al-01-house-election-winner"
+    "D": 0.5,
+    "R": 0.5,
+    "src": "2028-al-07-house-election-winner"
    }
   },
   "h-nm-02": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.08,
-    "R": 0.85,
-    "src": "2028-al-01-house-election-winner"
+    "D": 0.5,
+    "R": 0.5,
+    "src": "2028-al-02-house-election-winner"
    }
   },
   "h-ny-17": {
@@ -761,7 +762,7 @@
    "polymarket": {
     "D": 0.5,
     "R": 0.5,
-    "src": "2028-al-02-house-election-winner"
+    "src": "2028-az-02-house-election-winner"
    }
   },
   "h-wa-03": {
@@ -788,13 +789,6 @@
   }
  },
  "history": [
-  {
-   "t": 1798244860559,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.785
-  },
   {
    "t": 1798245024078,
    "sk": 0.999,
@@ -14787,6 +14781,13 @@
    "sp": 0.895,
    "hk": 0.999,
    "hp": 0.785
+  },
+  {
+   "t": 1798578900290,
+   "sk": 0.999,
+   "sp": 0.895,
+   "hk": 0.999,
+   "hp": 0.785
   }
  ],
  "outside": {
@@ -14819,15 +14820,15 @@
   "kalshi miss events KXCONTROLH-2026 404 https://api.elections.kalshi.com/trade-api/v2/events/KXCONTROLH-2026?with_nested_markets=true",
   "kalshi miss events KXGOVPARTYAZ-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYAZ-26?with_nested_markets=true",
   "kalshi miss events KXGOVAZ-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVAZ-26?with_nested_markets=true",
+  "kalshi miss GOVPARTYFL-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYFL-26&limit=50",
   "kalshi miss events KXGOVPARTYFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYFL-26?with_nested_markets=true",
-  "kalshi miss KXGOVPARTYFL-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYFL-26&limit=50",
-  "kalshi miss events KXGOVFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVFL-26?with_nested_markets=true",
+  "kalshi miss events KXGOVFL-26 429 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVFL-26?with_nested_markets=true",
   "kalshi miss KXGOVFL-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVFL-26&limit=50",
   "kalshi miss GOVPARTYGA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYGA-26&limit=50",
   "kalshi miss events KXGOVPARTYGA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYGA-26?with_nested_markets=true",
-  "kalshi miss events KXGOVGA-26 429 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVGA-26?with_nested_markets=true",
+  "kalshi miss KXGOVPARTYGA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYGA-26&limit=50",
+  "kalshi miss events KXGOVGA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVGA-26?with_nested_markets=true",
   "kalshi miss KXGOVGA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVGA-26&limit=50",
-  "kalshi miss GOVPARTYIA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYIA-26&limit=50",
   "kalshi miss events KXGOVPARTYIA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYIA-26?with_nested_markets=true",
   "kalshi miss KXGOVPARTYIA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYIA-26&limit=50",
   "kalshi miss events KXGOVIA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVIA-26?with_nested_markets=true",
@@ -14852,8 +14853,8 @@
   "kalshi miss KXGOVPARTYNV-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYNV-26&limit=50",
   "kalshi miss events KXGOVNV-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVNV-26?with_nested_markets=true",
   "kalshi miss KXGOVNV-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVNV-26&limit=50",
-  "kalshi miss GOVPARTYOH-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYOH-26&limit=50",
   "kalshi miss events KXGOVPARTYOH-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYOH-26?with_nested_markets=true",
-  "kalshi miss KXGOVPARTYOH-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYOH-26&limit=50"
+  "kalshi miss KXGOVPARTYOH-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYOH-26&limit=50",
+  "kalshi miss events KXGOVOH-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVOH-26?with_nested_markets=true"
  ]
 }
