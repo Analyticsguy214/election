@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798559498691,
+ "updatedAt": 1798559656053,
  "control": {
   "senate": {
    "kalshi": {
@@ -99,7 +99,7 @@
   "gov-nh": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.305,
+    "D": 0.3,
     "R": 0.655,
     "src": "2028-new-hampshire-governor-election-winner"
    }
@@ -172,7 +172,7 @@
    },
    "polymarket": {
     "D": 0.72,
-    "R": 0.25,
+    "R": 0.225,
     "src": "2028-georgia-senate-election-winner"
    }
   },
@@ -279,7 +279,7 @@
     "src": "SENATEOHS-26"
    },
    "polymarket": {
-    "D": 0.505,
+    "D": 0.51,
     "R": 0.465,
     "src": "2028-ohio-senate-election-winner"
    }
@@ -435,7 +435,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -546,7 +546,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -554,7 +554,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -584,7 +584,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -607,7 +607,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -615,7 +615,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -645,7 +645,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -752,7 +752,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -760,7 +760,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.085,
-    "R": 0.745,
+    "R": 0.79,
     "src": "2028-al-01-house-election-winner"
    }
   },
@@ -788,13 +788,6 @@
   }
  },
  "history": [
-  {
-   "t": 1798224169293,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.785
-  },
   {
    "t": 1798224340788,
    "sk": 0.999,
@@ -14787,6 +14780,13 @@
    "sp": 0.895,
    "hk": 0.999,
    "hp": 0.785
+  },
+  {
+   "t": 1798559656053,
+   "sk": 0.999,
+   "sp": 0.895,
+   "hk": 0.999,
+   "hp": 0.785
   }
  ],
  "outside": {
@@ -14852,8 +14852,8 @@
   "kalshi miss KXGOVPARTYNV-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYNV-26&limit=50",
   "kalshi miss events KXGOVNV-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVNV-26?with_nested_markets=true",
   "kalshi miss KXGOVNV-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVNV-26&limit=50",
-  "kalshi miss GOVPARTYOH-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYOH-26&limit=50",
   "kalshi miss events KXGOVPARTYOH-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYOH-26?with_nested_markets=true",
-  "kalshi miss KXGOVPARTYOH-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYOH-26&limit=50"
+  "kalshi miss KXGOVPARTYOH-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYOH-26&limit=50",
+  "kalshi miss events KXGOVOH-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVOH-26?with_nested_markets=true"
  ]
 }
