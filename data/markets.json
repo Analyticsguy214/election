@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798603498782,
+ "updatedAt": 1798603682349,
  "control": {
   "senate": {
    "kalshi": {
@@ -99,8 +99,8 @@
   "gov-nh": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.29,
-    "R": 0.55,
+    "D": 0.32,
+    "R": 0.555,
     "src": "2028-new-hampshire-governor-election-winner"
    }
   },
@@ -279,8 +279,8 @@
     "src": "SENATEOHS-26"
    },
    "polymarket": {
-    "D": 0.505,
-    "R": 0.46,
+    "D": 0.5,
+    "R": 0.465,
     "src": "2028-ohio-senate-election-winner"
    }
   },
@@ -412,7 +412,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.195,
-    "R": 0.77,
+    "R": 0.8,
     "src": "2028-ak-al-house-election-winner"
    }
   },
@@ -420,7 +420,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.37,
-    "R": 0.61,
+    "R": 0.615,
     "src": "2028-al-02-house-election-winner"
    }
   },
@@ -435,7 +435,7 @@
   "h-az-02": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.185,
+    "D": 0.18,
     "R": 0.665,
     "src": "2028-az-02-house-election-winner"
    }
@@ -443,7 +443,7 @@
   "h-az-06": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.185,
+    "D": 0.18,
     "R": 0.665,
     "src": "2028-az-02-house-election-winner"
    }
@@ -548,14 +548,14 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.305,
-    "R": 0.48,
+    "R": 0.59,
     "src": "2028-al-06-house-election-winner"
    }
   },
   "h-me-02": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.185,
+    "D": 0.18,
     "R": 0.665,
     "src": "2028-az-02-house-election-winner"
    }
@@ -616,7 +616,7 @@
   "h-nm-02": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.185,
+    "D": 0.18,
     "R": 0.665,
     "src": "2028-az-02-house-election-winner"
    }
@@ -761,7 +761,7 @@
   "h-va-02": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.185,
+    "D": 0.18,
     "R": 0.665,
     "src": "2028-az-02-house-election-winner"
    }
@@ -790,13 +790,6 @@
   }
  },
  "history": [
-  {
-   "t": 1798268321725,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.785
-  },
   {
    "t": 1798268481036,
    "sk": 0.999,
@@ -14789,6 +14782,13 @@
    "sp": 0.895,
    "hk": 0.999,
    "hp": 0.785
+  },
+  {
+   "t": 1798603682349,
+   "sk": 0.999,
+   "sp": 0.895,
+   "hk": 0.999,
+   "hp": 0.785
   }
  ],
  "outside": {
@@ -14824,11 +14824,13 @@
   "kalshi miss events KXGOVPARTYFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYFL-26?with_nested_markets=true",
   "kalshi miss events KXGOVFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVFL-26?with_nested_markets=true",
   "kalshi miss events KXGOVPARTYGA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYGA-26?with_nested_markets=true",
+  "kalshi miss KXGOVPARTYGA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYGA-26&limit=50",
   "kalshi miss events KXGOVGA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVGA-26?with_nested_markets=true",
+  "kalshi miss KXGOVGA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVGA-26&limit=50",
   "kalshi miss events KXGOVPARTYIA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYIA-26?with_nested_markets=true",
   "kalshi miss events KXGOVIA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVIA-26?with_nested_markets=true",
-  "kalshi miss KXGOVIA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVIA-26&limit=50",
   "kalshi miss events GOVPARTYKS-26 404 https://api.elections.kalshi.com/trade-api/v2/events/GOVPARTYKS-26?with_nested_markets=true",
+  "kalshi miss GOVPARTYKS-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYKS-26&limit=50",
   "kalshi miss events KXGOVPARTYKS-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYKS-26?with_nested_markets=true",
   "kalshi miss KXGOVPARTYKS-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYKS-26&limit=50",
   "kalshi miss events KXGOVKS-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVKS-26?with_nested_markets=true",
@@ -14845,7 +14847,7 @@
   "kalshi miss events KXGOVPARTYNV-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYNV-26?with_nested_markets=true",
   "kalshi miss KXGOVPARTYNV-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYNV-26&limit=50",
   "kalshi miss events KXGOVNV-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVNV-26?with_nested_markets=true",
-  "kalshi miss GOVPARTYOH-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYOH-26&limit=50",
+  "kalshi miss KXGOVNV-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVNV-26&limit=50",
   "kalshi miss events KXGOVPARTYOH-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYOH-26?with_nested_markets=true",
   "kalshi miss events KXGOVOH-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVOH-26?with_nested_markets=true",
   "kalshi miss KXGOVOH-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVOH-26&limit=50",
@@ -14854,8 +14856,6 @@
   "kalshi miss events KXGOVWI-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVWI-26?with_nested_markets=true",
   "kalshi miss KXGOVWI-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVWI-26&limit=50",
   "kalshi miss events SENATEFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/SENATEFL-26?with_nested_markets=true",
-  "kalshi miss events KXSENATEFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXSENATEFL-26?with_nested_markets=true",
-  "kalshi miss KXSENATEFL-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXSENATEFL-26&limit=50",
-  "kalshi miss SENATEFLS-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=SENATEFLS-26&limit=50"
+  "kalshi miss events KXSENATEFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXSENATEFL-26?with_nested_markets=true"
  ]
 }
