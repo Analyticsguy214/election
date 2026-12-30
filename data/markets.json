@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798631490956,
+ "updatedAt": 1798631647401,
  "control": {
   "senate": {
    "kalshi": {
@@ -71,7 +71,7 @@
    },
    "polymarket": {
     "R": 0.002,
-    "D": 0.009,
+    "D": 0.008,
     "src": "iowa-governor-margin-of-victory-2026"
    }
   },
@@ -411,8 +411,8 @@
   "h-ak-al": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.36,
-    "R": 0.555,
+    "D": 0.35,
+    "R": 0.56,
     "src": "2028-ak-al-house-election-winner"
    }
   },
@@ -420,14 +420,14 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.37,
-    "R": 0.45,
+    "R": 0.395,
     "src": "2028-al-02-house-election-winner"
    }
   },
   "h-az-01": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.335,
+    "D": 0.325,
     "R": 0.35,
     "src": "2028-az-01-house-election-winner"
    }
@@ -547,8 +547,8 @@
   "h-ky-06": {
    "kalshi": null,
    "polymarket": {
-    "D": 0.145,
-    "R": 0.68,
+    "D": 0.21,
+    "R": 0.69,
     "src": "2028-al-06-house-election-winner"
    }
   },
@@ -790,13 +790,6 @@
   }
  },
  "history": [
-  {
-   "t": 1798295000518,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.785
-  },
   {
    "t": 1798295176831,
    "sk": 0.999,
@@ -14789,6 +14782,13 @@
    "sp": 0.895,
    "hk": 0.999,
    "hp": 0.785
+  },
+  {
+   "t": 1798631647401,
+   "sk": 0.999,
+   "sp": 0.895,
+   "hk": 0.999,
+   "hp": 0.785
   }
  ],
  "outside": {
@@ -14826,11 +14826,11 @@
   "kalshi miss KXGOVPARTYFL-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYFL-26&limit=50",
   "kalshi miss events KXGOVFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVFL-26?with_nested_markets=true",
   "kalshi miss KXGOVFL-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVFL-26&limit=50",
-  "kalshi miss GOVPARTYGA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYGA-26&limit=50",
   "kalshi miss events KXGOVPARTYGA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYGA-26?with_nested_markets=true",
   "kalshi miss KXGOVPARTYGA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYGA-26&limit=50",
   "kalshi miss events KXGOVGA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVGA-26?with_nested_markets=true",
   "kalshi miss KXGOVGA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVGA-26&limit=50",
+  "kalshi miss GOVPARTYIA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=GOVPARTYIA-26&limit=50",
   "kalshi miss events KXGOVPARTYIA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYIA-26?with_nested_markets=true",
   "kalshi miss KXGOVPARTYIA-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYIA-26&limit=50",
   "kalshi miss events KXGOVIA-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVIA-26?with_nested_markets=true",
