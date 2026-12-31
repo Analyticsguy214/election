@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798716723276,
+ "updatedAt": 1798716899209,
  "control": {
   "senate": {
    "kalshi": {
@@ -556,7 +556,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.49,
-    "R": 0.475,
+    "R": 0.48,
     "src": "2028-al-02-house-election-winner"
    }
   },
@@ -609,7 +609,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.785,
-    "R": 0.17,
+    "R": 0.115,
     "src": "2028-al-07-house-election-winner"
    }
   },
@@ -617,7 +617,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.49,
-    "R": 0.475,
+    "R": 0.48,
     "src": "2028-al-02-house-election-winner"
    }
   },
@@ -762,7 +762,7 @@
    "kalshi": null,
    "polymarket": {
     "D": 0.49,
-    "R": 0.475,
+    "R": 0.48,
     "src": "2028-al-02-house-election-winner"
    }
   },
@@ -790,13 +790,6 @@
   }
  },
  "history": [
-  {
-   "t": 1798382473119,
-   "sk": 0.999,
-   "sp": 0.885,
-   "hk": 0.999,
-   "hp": 0.785
-  },
   {
    "t": 1798382631247,
    "sk": 0.999,
@@ -14789,6 +14782,13 @@
    "sp": 0.895,
    "hk": 0.999,
    "hp": 0.785
+  },
+  {
+   "t": 1798716899209,
+   "sk": 0.999,
+   "sp": 0.895,
+   "hk": 0.999,
+   "hp": 0.785
   }
  ],
  "outside": {
@@ -14855,7 +14855,7 @@
   "kalshi miss events KXGOVPARTYWI-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVPARTYWI-26?with_nested_markets=true",
   "kalshi miss KXGOVPARTYWI-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVPARTYWI-26&limit=50",
   "kalshi miss events KXGOVWI-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXGOVWI-26?with_nested_markets=true",
-  "kalshi miss SENATEAK-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=SENATEAK-26&limit=50",
-  "kalshi miss events KXSENATEAK-26 404 https://api.elections.kalshi.com/trade-api/v2/events/KXSENATEAK-26?with_nested_markets=true"
+  "kalshi miss KXGOVWI-26 429 https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXGOVWI-26&limit=50",
+  "kalshi miss events SENATEFL-26 404 https://api.elections.kalshi.com/trade-api/v2/events/SENATEFL-26?with_nested_markets=true"
  ]
 }
